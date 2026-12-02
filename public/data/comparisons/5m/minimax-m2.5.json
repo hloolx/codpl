@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "provider": "MiniMax",
+    "providerPlatform": "minimax",
+    "ttftP50": 1115,
+    "ttftP95": 1182.5,
+    "avgMedianTps": 155.09354625570109,
+    "avgLatency": 6.574856533999999,
+    "successRate": 1,
+    "sampleCount": 3,
+    "score": 1543.1898641842065,
+    "compositeScore": 81.05990695688214,
+    "latestProbeAt": "2026-12-02T18:25:43.62178699+08:00"
+  },
+  {
+    "provider": "Ollama Cloud",
+    "providerPlatform": "ollama_cloud",
+    "ttftP50": 0,
+    "ttftP95": 0,
+    "avgMedianTps": 0,
+    "avgLatency": 0,
+    "successRate": 0,
+    "sampleCount": 2,
+    "score": -1000,
+    "compositeScore": 0,
+    "latestProbeAt": "2026-12-02T18:25:25.791099595+08:00"
+  },
+  {
+    "provider": "OpenCode Go",
+    "providerPlatform": "opencode_go",
+    "ttftP50": 0,
+    "ttftP95": 0,
+    "avgMedianTps": 0,
+    "avgLatency": 0,
+    "successRate": 0,
+    "sampleCount": 1,
+    "score": -1000,
+    "compositeScore": 0,
+    "latestProbeAt": "2026-12-02T18:25:19.24373875+08:00"
+  }
+]
