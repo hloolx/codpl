@@ -2,15 +2,15 @@
   {
     "provider": "MiniMax",
     "providerPlatform": "minimax",
-    "ttftP50": 1121.5,
-    "ttftP95": 1299.25,
-    "avgMedianTps": 115.15147543198356,
-    "avgLatency": 9.9287851885,
+    "ttftP50": 1728,
+    "ttftP95": 2056.5,
+    "avgMedianTps": 118.11675230586586,
+    "avgLatency": 8.843557344,
     "successRate": 1,
-    "sampleCount": 2,
-    "score": 1218.3892228794016,
-    "compositeScore": 80.9760478540961,
-    "latestProbeAt": "2026-12-11T14:00:43.527958188+08:00"
+    "sampleCount": 3,
+    "score": 1142.0115802351952,
+    "compositeScore": 74.73931188332412,
+    "latestProbeAt": "2026-12-11T15:08:29.288619618+08:00"
   },
   {
     "provider": "Ollama Cloud",
@@ -23,7 +23,7 @@
     "sampleCount": 3,
     "score": -1000,
     "compositeScore": 0,
-    "latestProbeAt": "2026-12-11T14:00:36.474273945+08:00"
+    "latestProbeAt": "2026-12-11T15:08:10.419186616+08:00"
   },
   {
     "provider": "OpenCode Go",
@@ -33,9 +33,35 @@
     "avgMedianTps": 0,
     "avgLatency": 0,
     "successRate": 0,
-    "sampleCount": 2,
+    "sampleCount": 3,
     "score": -1000,
     "compositeScore": 0,
-    "latestProbeAt": "2026-12-11T14:00:21.737689788+08:00"
+    "latestProbeAt": "2026-12-11T15:08:05.155645327+08:00"
+  },
+  {
+    "provider": "无问芯穹",
+    "providerPlatform": "infini_genstudio",
+    "ttftP50": 0,
+    "ttftP95": 0,
+    "avgMedianTps": 0,
+    "avgLatency": 0,
+    "successRate": 0,
+    "sampleCount": 3,
+    "score": -1000,
+    "compositeScore": 0,
+    "latestProbeAt": "2026-12-11T15:07:51.142139996+08:00"
+  },
+  {
+    "provider": "火山引擎",
+    "providerPlatform": "volcengine",
+    "ttftP50": 0,
+    "ttftP95": 0,
+    "avgMedianTps": 0,
+    "avgLatency": 0,
+    "successRate": 0,
+    "sampleCount": 3,
+    "score": -1000,
+    "compositeScore": 0,
+    "latestProbeAt": "2026-12-11T15:07:49.055345428+08:00"
   }
 ]
